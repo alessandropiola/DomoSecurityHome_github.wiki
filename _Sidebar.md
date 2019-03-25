@@ -6,6 +6,6 @@
 - [**Hardware Dispositivi**](Hardware-Dispositivi)
 - [**Hardware Gateway**](Hardware-Gateway)
 - [**Hardware RemoteControl**](Hardware-RemoteControl)
-- [**Upgrade**](Upgrade)
-   * [**Update20190325**](Update20190325)
+- [**NextUpgrade**](NextUpgrade)
+
 - [**foto**](foto)
