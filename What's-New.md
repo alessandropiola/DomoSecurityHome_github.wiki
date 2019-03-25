@@ -5,10 +5,10 @@ Al piano 1 abbino 3 tapparelle ed una luce
 Al piano 2 abbiamo 4 frangisole elettrici.
 
 I comandi possibili sono come da foto
-PEDRO (Animale domestico): permette di chiudere tutto lasciando un po di luce in casa
-LUCE2P: Essendo frangisole, lascia giù ma girando le palette in modo da far passare il sole.
-APRI - CHIUDI: Permette di aprire e chiudere il dipositivo selezionato. Per selezionarlo basta fare click nelle finestre azzurre o sulla lampada esterna.
-PIANO: passa da un piano all'altro
+* PEDRO (Animale domestico): permette di chiudere tutto lasciando un po di luce in casa
+* LUCE2P: Essendo frangisole, lascia giù ma girando le palette in modo da far passare il sole.
+* APRI - CHIUDI: Permette di aprire e chiudere il dipositivo selezionato. Per selezionarlo basta fare click nelle finestre azzurre o sulla lampada esterna.
+* PIANO: passa da un piano all'altro
 
 ![](https://github.com/alessandropiola/DomoSecurityHome_github/blob/master/IMG/gate1p.jpg)
 ![](https://github.com/alessandropiola/DomoSecurityHome_github/blob/master/IMG/gate2p.jpg)
