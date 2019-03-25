@@ -8,10 +8,10 @@ Al piano 2 abbiamo 4 frangisole elettrici.
 I comandi possibili sono come da foto
 * PEDRO (Animale domestico): permette di chiudere tutto lasciando un po di luce in casa
 * LUCE2P: Essendo frangisole, lascia giù ma girando le palette in modo da far passare il sole.
-* APRI - CHIUDI: Permette di aprire e chiudere il dipositivo selezionato. Per selezionarlo basta fare click nelle finestre azzurre o sulla lampada esterna.
+* APRI - CHIUDI: Permette di aprire e chiudere il dispositivo selezionato. Per selezionarlo basta fare click nelle finestre azzurre o sulla lampada esterna.
 * PIANO: passa da un piano all'altro
 
-Tutti le tapparelle e frangisole hanno mantenuti i comandi con il pulsante apri chiudi presenti nella classica pulsantiera al muro.
+Tutte le tapparelle e i frangisole hanno mantenuto i comandi con il pulsante apri chiudi presenti nella classica pulsantiera a muro.
 Al piano superiore con i frangisole è stato programmato il tasto del sonoff in questo modo:
 * click apri tutti
 * doppio click chiudi tutto
