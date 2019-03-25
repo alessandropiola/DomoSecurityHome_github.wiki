@@ -7,3 +7,5 @@ Cos'è DomoSecurityHome? Un progetto che racchiude domotica e sicurezza tutta ho
 Ad oggi con la versione 1.0 permette di pilotare tapparelle e frangisole elettrici con configurazioni specifiche a seconda delle tipologie. Esempio in casa, fuori casa, con animali domestici ecc ecc
 
 con la versione 2.0 intendo gestire anche la parte security.
+
+![schema ](https://github.com/alessandropiola/DomoSecurityHome_github/blob/master/IMG/dsh1.png)
