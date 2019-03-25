@@ -1,4 +1,4 @@
-# Android Things
+# Hardware Gateway
 Una volta risolto il problema dei motori è divenuto necessario realizzare qualcosa che potesse comandarli in modo semplice e immediato.
 Ho pensato subito ad un Raspberry + Android things + Display Touch 5pollici + case
 e questo è il risultato
