@@ -1,5 +1,6 @@
 # Version 1.0 20190325
-Inizio progetto stabile
+Inizio progetto stabile.
+
 Gestione di 2 piani ed una lampada esterna.
 Al piano 1 abbino 3 tapparelle ed una luce
 Al piano 2 abbiamo 4 frangisole elettrici.
