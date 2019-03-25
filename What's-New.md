@@ -10,5 +10,10 @@ I comandi possibili sono come da foto
 * APRI - CHIUDI: Permette di aprire e chiudere il dipositivo selezionato. Per selezionarlo basta fare click nelle finestre azzurre o sulla lampada esterna.
 * PIANO: passa da un piano all'altro
 
+Tutti le tapparelle e frangisole hanno mantenuti i comandi con il pulsante apri chiudi presenti nella classica pulsantiera al muro.
+Al piano superiore con i frangisole è stato programmato il tasto del sonoff in questo modo:
+* click apri tutti
+* doppio click chiudi tutto
+
 ![](https://github.com/alessandropiola/DomoSecurityHome_github/blob/master/IMG/gate1p.jpg)
 ![](https://github.com/alessandropiola/DomoSecurityHome_github/blob/master/IMG/gate2p.jpg)
