@@ -12,7 +12,7 @@ I comandi possibili sono come da foto
 * PIANO: passa da un piano all'altro
 
 Tutte le tapparelle e i frangisole hanno mantenuto i comandi con il pulsante apri chiudi presenti nella classica pulsantiera a muro.
-Al piano superiore con i frangisole è stato programmato il tasto del sonoff in questo modo:
+Al piano superiore con i frangisole è stato programmato il tasto del sonoff (tasto fisico presente sul dispositiv0) in questo modo:
 * click apri tutti
 * doppio click chiudi tutto
 
