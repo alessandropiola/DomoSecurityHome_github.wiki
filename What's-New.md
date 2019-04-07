@@ -3,6 +3,8 @@ Aggiunta Tenda Nice
 Tramite telecomando NICE è stato integrato l'utilizzo della tenda da sole.
 Tramite i pin 
 BCM26-BMC16-BCM12 è ora possibile aprire-chiudere-fermare la tenda da sole sempre dal dispositivo Android Things 
+![](https://github.com/alessandropiola/DomoSecurityHome_github/blob/master/IMG/IMG_20190407_115024.jpg)
+
 # Version 1.0 20190325
 Inizio progetto stabile.
 
